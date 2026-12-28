@@ -14,4 +14,6 @@ class FoodItem extends Product{
     public function getSummary(): string {
         return $this->expiryDate . parent::getSummary();
     }
+ 
+
 }
